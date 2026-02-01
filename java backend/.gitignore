@@ -1,0 +1,5 @@
+application-prod.properties
+application-*.properties
+.env
+*.key
+secrets/
