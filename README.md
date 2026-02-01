@@ -37,5 +37,37 @@ The project focuses on clean architecture, RESTful APIs, and real-world backend 
 
 ---
 
-## 📂 Project Structure
+## ⚙️ How to Run This Project Locally
 
+Follow the steps below to run the project on your local machine.
+
+---
+
+## 🔧 Prerequisites
+
+Make sure you have the following installed:
+
+- Java 17+
+- Maven
+- Node.js (v16+ recommended)
+- npm
+- PostgreSQL
+- Git
+
+---
+
+## 🗄️ Database Setup
+
+1. Create a PostgreSQL database:
+```sql
+CREATE DATABASE emarket;
+ RUN BACKEND:
+cd backend
+mvn clean install
+mvn spring-boot:run
+runs at: http://localhost:8080
+
+RUN FRONTEND:
+npm install
+npm run dev
+runs at: http://localhost:3000
